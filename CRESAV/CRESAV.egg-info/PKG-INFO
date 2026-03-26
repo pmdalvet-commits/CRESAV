@@ -1,0 +1,28 @@
+Metadata-Version: 2.4
+Name: CRESAV
+Version: 1.0.0
+Summary: Módulo Python para salvar jogos com CreamySave
+Author: pmdalvet-commits
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Games/Entertainment
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
+
+# CRESAV
+
+O **CRESAV** é um módulo Python que dá suporte à linguagem **CreamySave**, usada para salvar jogos escritos em Python.
+
+## ✨ Recursos
+- Carregar arquivos `.sav` com sintaxe híbrida (Plankalkül + C + C++ + C# + Python + Ruby + Rust + JS).
+- Salvar variáveis persistentes diretamente em formato CreamySave.
+- Validar se o save pertence ao jogo correto (`fileofgame` = título da janela).
+- Executar lógica básica embutida no `.sav`.
+
+## 🚀 Instalação
+Após gerar o wheel:
+```bash
+pip install dist/CRESAV-0.1.0-py3-none-any.whl
